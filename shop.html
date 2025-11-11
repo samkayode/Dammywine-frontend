@@ -1,0 +1,1123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wine Store - Cart</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://js.paystack.co/v1/inline.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">Dammywine</div>
+        <div class="search-bar">
+          <i class="fas fa-search" id="searchBtn"></i>
+          <input
+            type="text"
+            placeholder="search any wine...."
+            id="searchInput"
+          />
+          <div id="searchResults"></div>
+        </div>
+        <a href="carts.html" class="cart-link">
+          <i class="fas fa-shopping-cart"></i>
+        </a>
+      </nav>
+    </header>
+    <main>
+      <section class="pure-wine">
+        <h2>Pure Wine</h2>
+        <div class="wines">
+          <div class="wine-card">
+            <img src="images/wine-images/valeta.jpeg" alt="Veleta" />
+            <p>75cl</p>
+            <h3>Veleta</h3>
+            <p>Berry and a touch of spice</p>
+            <p class="price" data-price="5500">#5500.00</p>
+            <div class="cart-control">
+              <button type="button" onclick="decreaseBtn(this)">-</button>
+              <span class="quantity">0</span>
+              <button type="button" onclick="increaseBtn(this)">+</button>
+            </div>
+            <button type="button" class="cart-btn" onclick="addToCart(this)">
+              Add to cart
+            </button>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/n-bacchus.jpeg" alt="Bacchus" />
+            <p>75cl</p>
+            <h3>Bacchus</h3>
+            <p>Crisp white with floral aroma</p>
+            <p class="price" data-price="4000">#4000.00</p>
+            <div class="cart-control">
+              <button type="button" onclick="decreaseBtn(this)">-</button>
+              <span class="quantity">0</span>
+              <button type="button" onclick="increaseBtn(this)">+</button>
+            </div>
+            <button type="button" class="cart-btn" onclick="addToCart(this)">
+              Add to cart
+            </button>
+          </div>
+          <div class="wine-card">
+            <img
+              src="images/wine-images/toma classic.jpeg"
+              alt="toma classic"
+            />
+            <p>75cl</p>
+            <h3>Toma Classic</h3>
+            <p>Elegant red with smooth tannins</p>
+            <p class="price" data-price="5200">#5200.00</p>
+            <div class="cart-control">
+              <button type="button" onclick="decreaseBtn(this)">-</button>
+              <span class="quantity">0</span>
+              <button type="button" onclick="increaseBtn(this)">+</button>
+            </div>
+            <button type="button" class="cart-btn" onclick="addToCart(this)">
+              Add to cart
+            </button>
+          </div>
+          <div class="wine-card">
+            <img
+              src="images/wine-images/baron de valls.jpeg"
+              alt="Baron de valls"
+            />
+            <p>75cl</p>
+            <h3>Baron De Valls</h3>
+            <p>Balanced red with fruits flavor</p>
+            <p class="price" data-price="6000">#6000.00</p>
+            <div class="cart-control">
+              <button type="button" onclick="decreaseBtn(this)">-</button>
+              <span class="quantity">0</span>
+              <button type="button" onclick="increaseBtn(this)">+</button>
+            </div>
+            <button type="button" class="cart-btn" onclick="addToCart(this)">
+              Add to cart
+            </button>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/cape more.jpeg" alt="cape" />
+            <p>75cl</p>
+            <h3>Cape More</h3>
+            <p>Full-bodied red with dark berry</p>
+            <p class="price" data-price="8200">#8200.00</p>
+            <div class="cart-control">
+              <button type="button" onclick="decreaseBtn(this)">-</button>
+              <span class="quantity">0</span>
+              <button type="button" onclick="increaseBtn(this)">+</button>
+            </div>
+            <button type="button" class="cart-btn" onclick="addToCart(this)">
+              Add to cart
+            </button>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/chamdor.jpeg" alt="chamdor" />
+            <p>75cl</p>
+            <h3>Chamdor</h3>
+            <p>Refreshing sparkling grape drink</p>
+            <p class="price" data-price="6500">#6500.00</p>
+            <div class="cart-control">
+              <button type="button" onclick="decreaseBtn(this)">-</button>
+              <span class="quantity">0</span>
+              <button type="button" onclick="increaseBtn(this)">+</button>
+            </div>
+            <button type="button" class="cart-btn" onclick="addToCart(this)">
+              Add to cart
+            </button>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/angel.jpeg" alt="angel" />
+            <p>75cl</p>
+            <h3>Angel</h3>
+            <p>Light and refreshing rose with berry</p>
+            <p class="price" data-price="8000">#8000.00</p>
+            <div class="cart-control">
+              <button type="button" onclick="decreaseBtn(this)">-</button>
+              <span class="quantity">0</span>
+              <button type="button" onclick="increaseBtn(this)">+</button>
+            </div>
+            <button type="button" class="cart-btn" onclick="addToCart(this)">
+              Add to cart
+            </button>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/pure heaven.jpeg" alt="heaven" />
+            <p>75cl</p>
+            <h3>Pure Heaven</h3>
+            <p>Sweet wine with tropical fruits</p>
+            <p class="price" data-price="6000">#6000.00</p>
+            <div class="cart-control">
+              <button type="button" onclick="decreaseBtn(this)">-</button>
+              <span class="quantity">0</span>
+              <button type="button" onclick="increaseBtn(this)">+</button>
+            </div>
+            <button type="button" class="cart-btn" onclick="addToCart(this)">
+              Add to cart
+            </button>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/Baron.jpeg" alt="Baron" />
+            <p>75cl</p>
+            <h3>Baron Romero</h3>
+            <p>Rich red with ripe plum flavour</p>
+            <p class="price" data-price="6000">#6000.00</p>
+            <div class="cart-control">
+              <button type="button" onclick="decreaseBtn(this)">-</button>
+              <span class="quantity">0</span>
+              <button type="button" onclick="increaseBtn(this)">+</button>
+            </div>
+            <button type="button" class="cart-btn" onclick="addToCart(this)">
+              Add to cart
+            </button>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/4th street.jpeg" alt="4th street" />
+            <p>75cl</p>
+            <h3>4th Street</h3>
+            <p>Lively sweet wine with juicy berry</p>
+            <p class="price" data-price="8500">#8500.00</p>
+            <div class="cart-control">
+              <button type="button" onclick="decreaseBtn(this)">-</button>
+              <span class="quantity">0</span>
+              <button type="button" onclick="increaseBtn(this)">+</button>
+            </div>
+            <button type="button" class="cart-btn" onclick="addToCart(this)">
+              Add to cart
+            </button>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/st lauren.jpeg" alt="st lauren" />
+            <p>75cl</p>
+            <h3>St lauren</h3>
+            <p>Rich Cherry Blend</p>
+            <p class="price" data-price="4500">#4500.00</p>
+            <div class="cart-control">
+              <button type="button" onclick="decreaseBtn(this)">-</button>
+              <span class="quantity">0</span>
+              <button type="button" onclick="increaseBtn(this)">+</button>
+            </div>
+            <button type="button" class="cart-btn" onclick="addToCart(this)">
+              Add to cart
+            </button>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/BAMA.jpeg" alt="bama" />
+            <p>75cl</p>
+            <h3>Bama</h3>
+            <p>Sweet and fruity wine</p>
+            <p class="price" data-price="5500">#5500.00</p>
+            <div class="cart-control">
+              <button type="button" onclick="decreaseBtn(this)">-</button>
+              <span class="quantity">0</span>
+              <button type="button" onclick="increaseBtn(this)">+</button>
+            </div>
+            <button type="button" class="cart-btn" onclick="addToCart(this)">
+              Add to cart
+            </button>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/Don paloma.jpeg" alt="don paloma" />
+            <p>75cl</p>
+            <h3>Don Paloma</h3>
+            <p>Bold red with rich dark fruit</p>
+            <p class="price" data-price="5500">#5500.00</p>
+            <div class="cart-control">
+              <button type="button" onclick="decreaseBtn(this)">-</button>
+              <span class="quantity">0</span>
+              <button type="button" onclick="increaseBtn(this)">+</button>
+            </div>
+            <button type="button" class="cart-btn" onclick="addToCart(this)">
+              Add to cart
+            </button>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/Eva.jpeg" alt="Eva" />
+            <p>75cl</p>
+            <h3>Eva</h3>
+            <p>Smooth, refreshing with fruity sparkle</p>
+            <p class="price" data-price="5500">#5500.00</p>
+            <div class="cart-control">
+              <button type="button" onclick="decreaseBtn(this)">-</button>
+              <span class="quantity">0</span>
+              <button type="button" onclick="increaseBtn(this)">+</button>
+            </div>
+            <button type="button" class="cart-btn" onclick="addToCart(this)">
+              Add to cart
+            </button>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/dorado.jpeg" alt="dorado" />
+            <p>75cl</p>
+            <h3>Dorado</h3>
+            <p>A golden blend with rich tropical notes</p>
+            <p class="price" data-price="5500">#5500.00</p>
+            <div class="cart-control">
+              <button type="button" onclick="decreaseBtn(this)">-</button>
+              <span class="quantity">0</span>
+              <button type="button" onclick="increaseBtn(this)">+</button>
+            </div>
+            <button type="button" class="cart-btn" onclick="addToCart(this)">
+              Add to cart
+            </button>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/san simon.jpeg" alt="san simon" />
+            <p>75cl</p>
+            <h3>San Simon</h3>
+            <p>A classic, well rounded wine</p>
+            <p class="price" data-price="8000">#8000.00</p>
+            <div class="cart-control">
+              <button type="button" onclick="decreaseBtn(this)">-</button>
+              <span class="quantity">0</span>
+              <button type="button" onclick="increaseBtn(this)">+</button>
+            </div>
+            <button type="button" class="cart-btn" onclick="addToCart(this)">
+              Add to cart
+            </button>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/asconi-agor.jpeg" alt="asconi" />
+            <p>75cl</p>
+            <h3>Asconi Agor</h3>
+            <p>A vibrant aromatic wine</p>
+            <p class="price" data-price="12000">#12000.00</p>
+            <div class="cart-control">
+              <button type="button" onclick="decreaseBtn(this)">-</button>
+              <span class="quantity">0</span>
+              <button type="button" onclick="increaseBtn(this)">+</button>
+            </div>
+            <button type="button" class="cart-btn" onclick="addToCart(this)">
+              Add to cart
+            </button>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/joven.jpeg" alt="joven" />
+            <p>75cl</p>
+            <h3>Joven</h3>
+            <p>Berry and a touch of spice</p>
+            <p class="price" data-price="6000">#6000.00</p>
+            <div class="cart-control">
+              <button type="button" onclick="decreaseBtn(this)">-</button>
+              <span class="quantity">0</span>
+              <button type="button" onclick="increaseBtn(this)">+</button>
+            </div>
+            <button type="button" class="cart-btn" onclick="addToCart(this)">
+              Add to cart
+            </button>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/four-cousin.jpeg" alt="four cousin" />
+            <p>75cl</p>
+            <h3>Four cousin</h3>
+            <p>A sweet, smooth wine with fruity</p>
+            <p class="price" data-price="9000">#9000.00</p>
+            <div class="cart-control">
+              <button type="button" onclick="decreaseBtn(this)">-</button>
+              <span class="quantity">0</span>
+              <button type="button" onclick="increaseBtn(this)">+</button>
+            </div>
+            <button type="button" class="cart-btn" onclick="addToCart(this)">
+              Add to cart
+            </button>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/andre copy.jpeg" alt="andre" />
+            <p>75cl</p>
+            <h3>Andre</h3>
+            <p>A crisp, sparkling wine</p>
+            <p class="price" data-price="14000">#14000.00</p>
+            <div class="cart-control">
+              <button type="button" onclick="decreaseBtn(this)">-</button>
+              <span class="quantity">0</span>
+              <button type="button" onclick="increaseBtn(this)">+</button>
+            </div>
+            <button type="button" class="cart-btn" onclick="addToCart(this)">
+              Add to cart
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="vodka">
+        <h2>Pure Vodka</h2>
+        <div class="wines">
+          <div class="wine-card">
+            <img src="images/wine-images/magic.jpeg" alt="magic moments" />
+            <p>75cl</p>
+            <h3>Magic Moments</h3>
+            <p>A smooth, triple-distilled vodka</p>
+            <p class="price" data-price="8000">#8000.00</p>
+            <div class="cart-control">
+              <button type="button" onclick="decreaseBtn(this)">-</button>
+              <span class="quantity">0</span>
+              <button type="button" onclick="increaseBtn(this)">+</button>
+            </div>
+            <button type="button" class="cart-btn" onclick="addToCart(this)">
+              Add to cart
+            </button>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/skyy.jpeg" alt="skyy" />
+            <p>75cl</p>
+            <h3>SKYY</h3>
+            <p>Premium vodka known for its purity</p>
+            <p class="price" data-price="25500">#25500.00</p>
+            <div class="cart-control">
+              <button type="button" onclick="decreaseBtn(this)">-</button>
+              <span class="quantity">0</span>
+              <button type="button" onclick="increaseBtn(this)">+</button>
+            </div>
+            <button type="button" class="cart-btn" onclick="addToCart(this)">
+              Add to cart
+            </button>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/x1.jpeg" alt="x1" />
+            <p>75cl</p>
+            <h3>Smirnoff X1</h3>
+            <p>A world-renowned vodka with a crisp</p>
+            <p class="price" data-price="6000">#6000.00</p>
+            <div class="cart-control">
+              <button type="button" onclick="decreaseBtn(this)">-</button>
+              <span class="quantity">0</span>
+              <button type="button" onclick="increaseBtn(this)">+</button>
+            </div>
+            <button type="button" class="cart-btn" onclick="addToCart(this)">
+              Add to cart
+            </button>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/vodka.jpeg" alt="vodka" />
+            <p>75cl</p>
+            <h3>Absolut Vodka</h3>
+            <p>A smooth swedish vodka</p>
+            <p class="price" data-price="25000">#25000.00</p>
+            <div class="cart-control">
+              <button type="button" onclick="decreaseBtn(this)">-</button>
+              <span class="quantity">0</span>
+              <button type="button" onclick="increaseBtn(this)">+</button>
+            </div>
+            <button type="button" class="cart-btn" onclick="addToCart(this)">
+              Add to cart
+            </button>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/bacadi.avif" alt="BACARDI" />
+            <p>75cl</p>
+            <h3>BACARDI</h3>
+            <p>Classic White</p>
+            <p class="price" data-price="24000">#24000.00</p>
+            <div class="cart-control">
+              <button type="button" onclick="decreaseBtn(this)">-</button>
+              <span class="quantity">0</span>
+              <button type="button" onclick="increaseBtn(this)">+</button>
+            </div>
+            <button type="button" class="cart-btn" onclick="addToCart(this)">
+              Add to cart
+            </button>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/ciroc.jpeg" alt="ciroc" />
+            <p>75cl</p>
+            <h3>Ciroc</h3>
+            <p>An ultra-premium vodka</p>
+            <p class="price" data-price="40000">#40000.00</p>
+            <div class="cart-control">
+              <button type="button" onclick="decreaseBtn(this)">-</button>
+              <span class="quantity">0</span>
+              <button type="button" onclick="increaseBtn(this)">+</button>
+            </div>
+            <button type="button" class="cart-btn" onclick="addToCart(this)">
+              Add to cart
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="Tequila">
+        <h2>Tequila</h2>
+        <div class="wines">
+          <div class="wine-card">
+            <img src="images/wine-images/olmeca.jpeg" alt="olmeca" />
+            <div class="sierra-text">
+              <p>75cl</p>
+              <h3>Olmeca Tequila</h3>
+              <p>A vibrant mexican tequila</p>
+              <p class="price" data-price="25000">#25000.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/Sierra.png" alt="sierra" />
+            <div class="sierra-text">
+              <p>75cl</p>
+              <h3>SIERRA TEQUILLA</h3>
+              <p>Rich Tequila Blend</p>
+              <p class="price" data-price="22000">#22000.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="whiskey">
+        <h2>Whiskey</h2>
+        <div class="wines">
+          <div class="wine-card">
+            <img src="images/wine-images/jackD.jpeg" alt="jack daniels" />
+            <div class="sierra-text">
+              <p>75cl</p>
+              <h3>Jack Daniel's</h3>
+              <p>Smooth Tennesse Whiskey</p>
+              <p class="price" data-price="30000">#30000.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/jameson.jpeg" alt="jameson" />
+            <div class="sierra-text">
+              <p>75cl</p>
+              <h3>Jameson</h3>
+              <p>Triple-distlilled. irish whiskey</p>
+              <p class="price" data-price="20000">#20000.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/red label.jpeg" alt="red label" />
+            <div class="sierra-text">
+              <p>75cl</p>
+              <h3>Red Label</h3>
+              <p>Bold Scotch blend with smoky notes</p>
+              <p class="price" data-price="20000">#20000.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/jager.jpeg" alt="jägermeister" />
+            <div class="sierra-text">
+              <p>70cl</p>
+              <h3>Jägermeister</h3>
+              <p>Herbal liqeur & 56 natural botanicals</p>
+              <p class="price" data-price="30000">#30000.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+          <div class="wine-card">
+            <img
+              src="images/wine-images/america honey.jpeg"
+              alt="americahoney"
+            />
+            <div class="sierra-text">
+              <p>75cl</p>
+              <h3>American Honey</h3>
+              <p>Sweet bourbon liqeur</p>
+              <p class="price" data-price="25000">#25000.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/william.jpeg" alt="william lawson" />
+            <div class="sierra-text">
+              <p>75cl</p>
+              <h3>William Lawson's</h3>
+              <p>Scotch whisky with a rich taste</p>
+              <p class="price" data-price="25000">#25000.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/8pm.jpeg" alt="8pm" />
+            <div class="sierra-text">
+              <p>75cl</p>
+              <h3>8PM</h3>
+              <p>Affordable whisky with warm honey</p>
+              <p class="price" data-price="9000">#9000.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/8pm grain.jpeg" alt="8pmgrain" />
+            <div class="sierra-text">
+              <p>75cl</p>
+              <h3>8PM Grain</h3>
+              <p>A smooth grain whisky with spice</p>
+              <p class="price" data-price="9000">#9000.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+          <div class="wine-card">
+            <img
+              src="images/wine-images/white and blue.jpeg"
+              alt="white&blue"
+            />
+            <div class="sierra-text">
+              <p>75cl</p>
+              <h3>White & Blue</h3>
+              <p>Light whisky witha smoky touch</p>
+              <p class="price" data-price="6000">#6000.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/imperial.jpeg" alt="imperial-blue" />
+            <div class="sierra-text">
+              <p>75cl</p>
+              <h3>Imperial Blue</h3>
+              <p>Smooth blend with crisp</p>
+              <p class="price" data-price="6000">#6000.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+          <div class="wine-card">
+            <img
+              src="images/wine-images/imperial black.jpeg"
+              alt="imperial-black"
+            />
+            <div class="sierra-text">
+              <p>75cl</p>
+              <h3>Imperial Black</h3>
+              <p>Whisky with a rich blend of malt</p>
+              <p class="price" data-price="10500">#10500.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+          <div class="wine-card">
+            <img
+              src="images/wine-images/black island.jpeg"
+              alt="black-island"
+            />
+            <div class="sierra-text">
+              <p>75cl</p>
+              <h3>Black Island</h3>
+              <p>A bold whisky with a smooth taste</p>
+              <p class="price" data-price="5500">#5500.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="cognac & rum">
+        <h2>Cognac $ Rum</h2>
+        <div class="wines">
+          <div class="wine-card">
+            <img src="images/wine-images/hennesy.jpeg" alt="Hennessy" />
+            <div class="sierra-text">
+              <p>70cl</p>
+              <h3>Hennessy</h3>
+              <p>A world-renowned cognac</p>
+              <p class="price" data-price="65000">#65000.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/elliot.jpeg" alt="elliot" />
+            <div class="sierra-text">
+              <p>75cl</p>
+              <h3>Elliot</h3>
+              <p>A fine whiskey with smooth taste</p>
+              <p class="price" data-price="12000">#12000.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/don royale.jpeg" alt="don royale" />
+            <div class="sierra-text">
+              <p>75cl</p>
+              <h3>Don Royale</h3>
+              <p>A smooth brandy flavour drink</p>
+              <p class="price" data-price="10500">#10500.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+          <div class="wine-card">
+            <img
+              src="images/wine-images/captain jack.jpeg"
+              alt="captain jack"
+            />
+            <div class="sierra-text">
+              <p>75cl</p>
+              <h3>Captain Jack</h3>
+              <p>A smooth rum-inspired spirit drink</p>
+              <p class="price" data-price="10500">#10500.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="Gin">
+        <h2>Gin</h2>
+        <div class="wines">
+          <div class="wine-card">
+            <img src="images/wine-images/gordons.jpeg" alt="gordons" />
+            <div class="sierra-text">
+              <p>75cl</p>
+              <h3>Gordon's</h3>
+              <p>A classic london dry gin</p>
+              <p class="price" data-price="10000">#10000.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/bombay.jpeg" alt="bombay" />
+            <div class="sierra-text">
+              <p>75cl</p>
+              <h3>Bombay</h3>
+              <p>premium gin with a crisp taste</p>
+              <p class="price" data-price="10000">#10000.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/regal.jpeg" alt="regal" />
+            <div class="sierra-text">
+              <p>75cl</p>
+              <h3>Regal</h3>
+              <p>A smooth whisky</p>
+              <p class="price" data-price="10000">#10000.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/big ben.jpeg" alt="big ben" />
+            <div class="sierra-text">
+              <p>75cl</p>
+              <h3>Big Ben</h3>
+              <p>A smooth affordable brandy</p>
+              <p class="price" data-price="10000">#10000.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/lords.jpeg" alt="lords" />
+            <div class="sierra-text">
+              <p>75cl</p>
+              <h3>Lord's</h3>
+              <p>A smooth Nigerian gin</p>
+              <p class="price" data-price="4700">#4700.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/chelsea.jpeg" alt="chelsea" />
+            <div class="sierra-text">
+              <p>75cl</p>
+              <h3>Chelsea</h3>
+              <p>A classic london dry gin</p>
+              <p class="price" data-price="10000">#10000.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/flirt vodka.jpeg" alt="flirt vodka" />
+            <div class="sierra-text">
+              <p>75cl</p>
+              <h3>Flirt Vodka</h3>
+              <p>A smooth vodka with a crisp taste</p>
+              <p class="price" data-price="10000">#10000.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/campari.jpeg" alt="Campari" />
+            <div class="sierra-text">
+              <p>75cl</p>
+              <h3>Campari</h3>
+              <p>A classic italian aperitif flavour</p>
+              <p class="price" data-price="10000">#10000.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/best cream.jpeg" alt="best cream" />
+            <div class="sierra-text">
+              <p>75cl</p>
+              <h3>Best Cream</h3>
+              <p>A smooth cream rich liqueur</p>
+              <p class="price" data-price="10000">#10000.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/skirt.jpeg" alt="skirt" />
+            <div class="sierra-text">
+              <p>70cl</p>
+              <h3>Skirt</h3>
+              <p>A smooth blended brandy</p>
+              <p class="price" data-price="10000">#10000.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="Herbal">
+        <h2>Herbal</h2>
+        <div class="wines">
+          <div class="wine-card">
+            <img src="images/wine-images/seaman.jpeg" alt="seaman" />
+            <div class="sierra-text">
+              <p>75cl</p>
+              <h3>Seaman Schnapps</h3>
+              <p>A traditional herbal spirit drink</p>
+              <p class="price" data-price="4000">#4000.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/orijin.jpeg" alt="orijin" />
+            <div class="sierra-text">
+              <p>75cl</p>
+              <h3>Orijin Bitters</h3>
+              <p>A bittersweet herbal drink</p>
+              <p class="price" data-price="5000">#5000.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/action.jpeg" alt="action bitters" />
+            <div class="sierra-text">
+              <p>75cl</p>
+              <h3>Action Bitters</h3>
+              <p>A strong herbal bitters drink</p>
+              <p class="price" data-price="5500">#5500.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="Beers">
+        <h2>Beers</h2>
+        <div class="wines">
+          <div class="wine-card">
+            <img src="images/wine-images/goldberg.jpeg" alt="goldberg" />
+            <div class="sierra-text">
+              <p>50cl</p>
+              <h3>Goldberg</h3>
+              <p>Smooth crisp nigerian beer</p>
+              <p class="price" data-price="800">#800.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/heineken.jpeg" alt="Heineken" />
+            <div class="sierra-text">
+              <p>50cl</p>
+              <h3>Heineken</h3>
+              <p>Premium dutch lager</p>
+              <p class="price" data-price="800">#800.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/desperado.jpeg" alt="desperado" />
+            <div class="sierra-text">
+              <p>50cl</p>
+              <h3>Desperado</h3>
+              <p>Unique tequila-flavoured lager</p>
+              <p class="price" data-price="1000">#1000.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/bullet.jpeg" alt="bullet" />
+            <div class="sierra-text">
+              <p>50cl</p>
+              <h3>Bullet</h3>
+              <p>A bold full bodied stout</p>
+              <p class="price" data-price="1500">#1500.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+          <div class="wine-card">
+            <img src="images/wine-images/orijin-can.jpeg" alt="orijin-can" />
+            <div class="sierra-text">
+              <p>50cl</p>
+              <h3>Orijin Can</h3>
+              <p>A distinctly Nigerian alcoholic blend</p>
+              <p class="price" data-price="1500">#1500.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+          <div class="wine-card">
+            <img
+              src="images/wine-images/smirnoff-can.jpeg"
+              alt="smirnoff-can"
+            />
+            <div class="sierra-text">
+              <p>50cl</p>
+              <h3>Smirnoff Can</h3>
+              <p>A crisp, refreshing vodka-based drink</p>
+              <p class="price" data-price="1500">#1500.00</p>
+              <div class="cart-control">
+                <button type="button" onclick="decreaseBtn(this)">-</button>
+                <span class="quantity">0</span>
+                <button type="button" onclick="increaseBtn(this)">+</button>
+              </div>
+              <button type="button" class="cart-btn" onclick="addToCart(this)">
+                Add to cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>&copy;<span id="year"></span>Dammywine, All right reserved</p>
+    </footer>
+    <script src="script.js"></script>
+    <script src="shop.js"></script>
+  </body>
+</html>

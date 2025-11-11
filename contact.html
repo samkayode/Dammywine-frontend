@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wine Store - Cart</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://js.paystack.co/v1/inline.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">Dammywine</div>
+        <a href="shop.html" class="back-link">⬅ Back to Shop</a>
+      </nav>
+    </header>
+    <main id="contact">
+      <h2>Contact Us</h2>
+      <p>
+        We'd love to hear from you. Reach out via any of the channels below:
+      </p>
+      <div id="contact-info">
+        <p>
+          <strong>Address:</strong> Better-life Area, at the back of Soro local
+          Govnt sabo, Oyo
+        </p>
+        <p>
+          <strong>Phone:</strong>
+          <a href="tel:+2349163549446">+234 916 354 9446</a>
+        </p>
+        <p>
+          <strong>Email:</strong>
+          <a href="mailto:info@damisiolorunsegun@gmail.com"
+            >info@damisiolorunsegun@gmail.com</a
+          >
+        </p>
+        <p><strong>Hours:</strong> Mon-Sat: 9am - 9pm, Sun: 12pm - 6pm</p>
+      </div>
+
+      <form id="contact-form">
+        <label for="name">Name</label>
+        <input type="text" placeholder=" Your Name" id="name" required />
+        <label for="mail">Email</label>
+        <input type="email" placeholder="Your Email" id="mail" required />
+        <label for="message">Message</label>
+        <textarea id="message" placeholder="Enter Your Mesage..." required>
+Message</textarea
+        >
+        <button type="button" id="form-message">Submit</button>
+      </form>
+    </main>
+
+    <footer>
+      <p>&copy; <span id="my-year"> </span> Dammywine, All rights reserved</p>
+    </footer>
+  </body>
+  <script src="cart.js"></script>
+</html>
